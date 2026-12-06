@@ -1,5 +1,5 @@
 <advice xmlns="http://www.springframework.org/schema/cache"/>
 
 <advice xmlns="http://java.sun.com/JSP/Page" >
-    <column id="qwerty" />
+    <column id="qwerty" label="asdfg"/>
 </advice>
